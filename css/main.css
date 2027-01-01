@@ -162,7 +162,8 @@ a {
 }
 
 /* For Custom Colors */
-#course-accordion .accordion-button:not(.collapsed) {
+#course-accordion .accordion-button:not(.collapsed),
+#research-accordion .accordion-button:not(.collapsed) {
    background-color: #ecf1f8;
    color: #000000 !important;
 }
